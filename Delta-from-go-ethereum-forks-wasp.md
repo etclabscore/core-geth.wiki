@@ -4,17 +4,17 @@
 
 | | |
 |---|---|
-| Base | `75f1a476db4b3280fc53159dfe0499bd47bea0eb` |
-| Head | [`55bc90177ab0904ce271a230c552f39e11d0c707`](https://github.com/etclabscore/core-geth/commit/55bc90177ab0904ce271a230c552f39e11d0c707) |
+| Base | `3d6f5039a58c6176d91ffff0c93f6d19a18752ec` |
+| Head | [`43f96a44d05472967feddfdf684cb16093ddbcf3`](https://github.com/etclabscore/core-geth/commit/43f96a44d05472967feddfdf684cb16093ddbcf3) |
 | Upstream | https://github.com/ethereum/go-ethereum |
-| Generated | 2026-12-20 02:54 UTC |
+| Generated | 2026-12-23 14:32 UTC |
 | Script | `fork_delta.py`, sha256 `158b3861a27cc363…` |
 | Notes | `fork_delta.yml`, sha256 `72b624dfabae4e83…` |
 
 To reproduce, fetch go-ethereum into the same repository and run:
 
 ```sh
-python3 fork_delta.py --repo . --base 75f1a476db4b --head 55bc90177ab0 --title 'forks/wasp: delta from go-ethereum'
+python3 fork_delta.py --repo . --base 3d6f5039a58c --head 43f96a44d054 --title 'forks/wasp: delta from go-ethereum'
 ```
 
 ## How to read this report
@@ -39,62 +39,62 @@ Each commit of the branch falls into one of these groups. Test code (`*_test.go`
 
 | # | Commit | Subject | Group | Upstream | Non-test +/− |
 |---:|---|---|---|---|---:|
-| 1 | [`3a6cf2d9e`](https://github.com/etclabscore/core-geth/commit/3a6cf2d9ef0e8115cb25e1762f37c6da5e1fad51) | [consensus/misc: hardening header verification (#33860)](#c01) | adapted pick | [`550ca91b1`](https://github.com/ethereum/go-ethereum/commit/550ca91b179493e5c0394ee644efed3deefb890e) ([#33860](https://github.com/ethereum/go-ethereum/pull/33860)) | +4 −0 |
-| 2 | [`50b399b08`](https://github.com/etclabscore/core-geth/commit/50b399b0830c3bfeeeaad4fce608b0924fd76bc6) | [params, consensus, core: make EIP-1559 elasticity and initial base fee configurable](#c02) | own code |  | +148 −7 |
-| 3 | [`ffd1072ce`](https://github.com/etclabscore/core-geth/commit/ffd1072cee482a107c2441df7d2276549d30bd03) | miner: test the gas limit at the EIP-1559 fork block | own tests |  | +0 −0 |
-| 4 | [`5b63536ad`](https://github.com/etclabscore/core-geth/commit/5b63536ad951694aac2b5612956663434fd0f3b4) | [core/state: remove account reset operation v2 (#29520)](#c04) | adapted pick | [`0d4c38865`](https://github.com/ethereum/go-ethereum/commit/0d4c38865e9cda492e71221c4c429d9b1bec8ac5) ([#29520](https://github.com/ethereum/go-ethereum/pull/29520)) | +49 −10 |
-| 5 | [`277a9a98f`](https://github.com/etclabscore/core-geth/commit/277a9a98fa3cc0b296605012cdaeb5326bf7047e) | [all: implement eip-7702 set code tx (#30078)](#c05) | adapted pick | [`f808d7357`](https://github.com/ethereum/go-ethereum/commit/f808d7357ed4076b224a8c6fe47893ce022f9409) ([#30078](https://github.com/ethereum/go-ethereum/pull/30078)) | +943 −52 |
-| 6 | [`05686bfd9`](https://github.com/etclabscore/core-geth/commit/05686bfd97f95300332a8bcc0f75900a18fc8805) | all: add ETC Wasp tests for EIP-7702 | own tests |  | +0 −0 |
-| 7 | [`f78e4ea2f`](https://github.com/etclabscore/core-geth/commit/f78e4ea2f666c42a54afc748b0aa42064cad0694) | [core/types, internal/ethapi: fixes for prague RPC encoding (#30926)](#c07) | adapted pick | [`06dfb4236`](https://github.com/ethereum/go-ethereum/commit/06dfb42365a33b4d47af9731892de2eb4e3b6f19) ([#30926](https://github.com/ethereum/go-ethereum/pull/30926)) | +11 −8 |
-| 8 | [`af4ec597c`](https://github.com/etclabscore/core-geth/commit/af4ec597c4af631eb52ea937399e6b5af3a026a1) | [core/types: updates for EIP-7702 API functions (#30933)](#c08) | adapted pick | [`9d4b29f29`](https://github.com/ethereum/go-ethereum/commit/9d4b29f291652c1f681afd616d4427bfedf08c7a) ([#30933](https://github.com/ethereum/go-ethereum/pull/30933)) | +85 −91 |
-| 9 | [`5b89d8218`](https://github.com/etclabscore/core-geth/commit/5b89d82187834073de1c5be353c48b9b40c79800) | core/types: rename SetCodeAuthorization 'v' to 'yParity' | identical pick | [`73a4ecf67`](https://github.com/ethereum/go-ethereum/commit/73a4ecf675f6714e1fdf49904ce9426841de2e02) | +4 −4 |
-| 10 | [`4f2ec49c8`](https://github.com/etclabscore/core-geth/commit/4f2ec49c8ae5e96bef629cdafda4cb537e7db722) | [core, core/types: rename AuthList to SetCodeAuthorizations (#30935)](#c10) | adapted pick | [`f1e6372ee`](https://github.com/ethereum/go-ethereum/commit/f1e6372eeadf02f46e0930eeb58910b84f3655dd) ([#30935](https://github.com/ethereum/go-ethereum/pull/30935)) | +50 −50 |
-| 11 | [`a971930f0`](https://github.com/etclabscore/core-geth/commit/a971930f059f7109e62ad22e3972af70716aa509) | [core/types: change SetCodeTx.ChainID to uint256 (#30982)](#c11) | adapted pick | [`04a336aee`](https://github.com/ethereum/go-ethereum/commit/04a336aee8a911504b2bacc3fb755d726829b235) ([#30982](https://github.com/ethereum/go-ethereum/pull/30982)) | +33 −27 |
-| 12 | [`de1f63666`](https://github.com/etclabscore/core-geth/commit/de1f63666a127728e73bb0e2a64237b146fbfed9) | core: add ETC Wasp tests for EIP-7702 authorizations | own tests |  | +0 −0 |
-| 13 | [`695cfd6a6`](https://github.com/etclabscore/core-geth/commit/695cfd6a6e6752467c489035e29fcf67c2ec3b88) | core/types: correct chainId check for pragueSigner (#31032) | identical pick | [`17199daa7`](https://github.com/ethereum/go-ethereum/commit/17199daa76590b581dfcc28d500fcbb6105c7e69) ([#31032](https://github.com/ethereum/go-ethereum/pull/31032)) | +2 −2 |
-| 14 | [`ee40dcac6`](https://github.com/etclabscore/core-geth/commit/ee40dcac6e0f7d43de5e0fc2d0dc5c04d21dcab4) | core/types: initialize ChainID in SetCodeTx copy method (#31054) | identical pick | [`530adfc8e`](https://github.com/ethereum/go-ethereum/commit/530adfc8e3ef9c8b6356facecdec10b30fb81d7d) ([#31054](https://github.com/ethereum/go-ethereum/pull/31054)) | +4 −1 |
-| 15 | [`95c7ff5d6`](https://github.com/etclabscore/core-geth/commit/95c7ff5d646f346e9d1b325a89c7c0d741f51e7c) | [core/vm: EXTCODE* return delegation designator for 7702 (#31089)](#c15) | adapted pick | [`a50cac5bb`](https://github.com/ethereum/go-ethereum/commit/a50cac5bbe1aeb6fdd74f02a83cea5a459bcab19) ([#31089](https://github.com/ethereum/go-ethereum/pull/31089)) | +0 −60 |
-| 16 | [`e1824d052`](https://github.com/etclabscore/core-geth/commit/e1824d05245613496e02522f2590cc5c1b27c3c5) | core: add ETC Wasp test for EXTCODE* on delegated accounts | own tests |  | +0 −0 |
-| 17 | [`3a87a592a`](https://github.com/etclabscore/core-geth/commit/3a87a592a126ca62bb799cffeb68941d3e2955de) | [core: exempt delegation designators from the EOA check only from Prague (#36178)](#c17) | adapted pick | [`7a56135d7`](https://github.com/ethereum/go-ethereum/commit/7a56135d76f3ec4080b9dbdb4be1b94abf6adffa) ([#36178](https://github.com/ethereum/go-ethereum/pull/36178)) | +3 −1 |
-| 18 | [`92c4d5185`](https://github.com/etclabscore/core-geth/commit/92c4d51855a080f6580579e84df16f689715eb9b) | [core/types: reduce allocs in transaction signing (#31258)](#c18) | equivalent pick | [`b47e4d5b3`](https://github.com/ethereum/go-ethereum/commit/b47e4d5b38b34c045cb10af6c0b5603c285310cd) ([#31258](https://github.com/ethereum/go-ethereum/pull/31258)) | +88 −64 |
-| 19 | [`c21951ee2`](https://github.com/etclabscore/core-geth/commit/c21951ee2e322a22f752edb61a78e085fb674bea) | [core/types: cleanup tx signer logic (#31434)](#c19) | adapted pick | [`80b8d7a13`](https://github.com/ethereum/go-ethereum/commit/80b8d7a13c20254a9cfb9f7cbca1ab00aa6a3b50) ([#31434](https://github.com/ethereum/go-ethereum/pull/31434)) | +140 −217 |
-| 20 | [`51beffad0`](https://github.com/etclabscore/core-geth/commit/51beffad01d4b4ec84a2455f9d508af4b4649e4f) | core, core/types: add ETC Wasp tests for signer tx types | own tests |  | +0 −0 |
-| 21 | [`7f543a9a1`](https://github.com/etclabscore/core-geth/commit/7f543a9a1a2fff03ea6ae061ba0db6154dbe1f31) | [core: add fork validation in state transition (#35588)](#c21) | adapted pick | [`2dfea58b9`](https://github.com/ethereum/go-ethereum/commit/2dfea58b921acd6bd17771a43871c7392bc23054) ([#35588](https://github.com/ethereum/go-ethereum/pull/35588)) | +10 −0 |
-| 22 | [`e9c4778b2`](https://github.com/etclabscore/core-geth/commit/e9c4778b2e9b5bdc66bd056a1cce72871c0ef7ca) | [core/txpool/legacypool: add support for SetCode transactions (#31073)](#c22) | adapted pick | [`cdb66c89d`](https://github.com/ethereum/go-ethereum/commit/cdb66c89d6f8de3afd5e8d72bb5a0e3f46c27362) ([#31073](https://github.com/ethereum/go-ethereum/pull/31073)) | +126 −7 |
-| 23 | [`21886cf04`](https://github.com/etclabscore/core-geth/commit/21886cf0460a51e9fbf35cfb2631d0f3f92096b2) | core/txpool/legacypool: add ETC Wasp tests | own tests |  | +0 −0 |
-| 24 | [`7cff08ffb`](https://github.com/etclabscore/core-geth/commit/7cff08ffbb631881ad9ed93e696ce815684c67de) | core/txpool/legacypool: add setCodeTx reorg test (#31206) | identical pick | [`c8781be76`](https://github.com/ethereum/go-ethereum/commit/c8781be76277e5ef8c8d6933aeb21ea6f34013bd) ([#31206](https://github.com/ethereum/go-ethereum/pull/31206)) | +0 −0 |
-| 25 | [`f0bcf0277`](https://github.com/etclabscore/core-geth/commit/f0bcf027731aeaa16fda354eccf243b4c2867490) | [core/txpool: move setcode tx validation into legacyPool (#31209)](#c25) | equivalent pick | [`9211a0e3e`](https://github.com/ethereum/go-ethereum/commit/9211a0e3ec778680916d52b6345f23bf262cfc0f) ([#31209](https://github.com/ethereum/go-ethereum/pull/31209)) | +59 −57 |
-| 26 | [`db12f1333`](https://github.com/etclabscore/core-geth/commit/db12f1333b58f389bb27b176cb419f73f307e14f) | [core/txpool: fix error logs flood caused by removeAuthorities (#31249)](#c26) | equivalent pick | [`fc4dd183e`](https://github.com/ethereum/go-ethereum/commit/fc4dd183e9327af9b5443fdea0bfbf68f041826e) ([#31249](https://github.com/ethereum/go-ethereum/pull/31249)) | +14 −5 |
-| 27 | [`6c1f40e0a`](https://github.com/etclabscore/core-geth/commit/6c1f40e0aa1f1bea92ce9d9d17d2556ea9dd441f) | core/txpool/legacypool: reject gapped tx from delegated account (#31430) | identical pick | [`7fed9584b`](https://github.com/ethereum/go-ethereum/commit/7fed9584b5426be5db6d7b0198acdec6515d9c81) ([#31430](https://github.com/ethereum/go-ethereum/pull/31430)) | +32 −22 |
-| 28 | [`67378362f`](https://github.com/etclabscore/core-geth/commit/67378362f4ae160fe883a1e247322851f566a7a2) | core/txpool/legacypool: fix data race in checkDelegationLimit (#31475) | identical pick | [`141968a48`](https://github.com/ethereum/go-ethereum/commit/141968a48b45bf343c5921057eca158df5d3c96e) ([#31475](https://github.com/ethereum/go-ethereum/pull/31475)) | +8 −1 |
-| 29 | [`184a9aa52`](https://github.com/etclabscore/core-geth/commit/184a9aa52802203c0cd70c5202d74e133261d6f8) | [core/txpool: allow tx and authority regardless of admission order (#31373)](#c29) | adapted pick | [`0c2ad0767`](https://github.com/ethereum/go-ethereum/commit/0c2ad076734e87fcc008e4718ba7b1f4f881b1fa) ([#31373](https://github.com/ethereum/go-ethereum/pull/31373)) | +10 −2 |
-| 30 | [`d12550416`](https://github.com/etclabscore/core-geth/commit/d12550416663de2ad0f9297af7fec87fe22c40e7) | [internal/ethapi: exclude 7702 authorities from result in eth_createAccessList (#31336)](#c30) | adapted pick | [`c49aadc4b`](https://github.com/ethereum/go-ethereum/commit/c49aadc4b628c55da9948b0a1f37f487129ce28a) ([#31336](https://github.com/ethereum/go-ethereum/pull/31336)) | +29 −12 |
-| 31 | [`1b39e784d`](https://github.com/etclabscore/core-geth/commit/1b39e784d49d45c48e6d6e7c9c4fab472195c091) | [internal/ethapi: include AuthorizationList in gas estimation (#33849)](#c31) | equivalent pick | [`1625064c6`](https://github.com/ethereum/go-ethereum/commit/1625064c689ecb05f84a780d81b29e34c7b3fc7c) ([#33849](https://github.com/ethereum/go-ethereum/pull/33849)) | +1 −0 |
-| 32 | [`b9c3257b0`](https://github.com/etclabscore/core-geth/commit/b9c3257b008c9bb0ca8b095772366a579248b24a) | internal/ethapi: add ETC Wasp tests for calls with an authorization list | own tests |  | +0 −0 |
-| 33 | [`df10f92f5`](https://github.com/etclabscore/core-geth/commit/df10f92f55da2d453b17e2691d4f4b668ddadf9a) | internal: SetCodeTx tx.To must not be nil (#35094) | identical pick | [`ff45d1dd7`](https://github.com/ethereum/go-ethereum/commit/ff45d1dd7b918d07481c8da7dddc00377224b969) ([#35094](https://github.com/ethereum/go-ethereum/pull/35094)) | +3 −0 |
-| 34 | [`677ff6e0d`](https://github.com/etclabscore/core-geth/commit/677ff6e0d61ead9e5c01ef2f85896e9a4a34d304) | internal/ethapi: reject gasPrice together with authorizationList (#35320) | identical pick | [`2133e014a`](https://github.com/ethereum/go-ethereum/commit/2133e014ae24553561066cd1c4677eeff5f986a8) ([#35320](https://github.com/ethereum/go-ethereum/pull/35320)) | +6 −0 |
-| 35 | [`a357cdd72`](https://github.com/etclabscore/core-geth/commit/a357cdd72a0b4b67c5a26418291c5454acc25a2f) | [internal/ethapi: reject blob and setcode call args without "to" (#35695)](#c35) | adapted pick | [`a37c97d9d`](https://github.com/ethereum/go-ethereum/commit/a37c97d9d9da65d9330077bdb4db5a05d61b5240) ([#35695](https://github.com/ethereum/go-ethereum/pull/35695)) | +12 −1 |
-| 36 | [`fe915b3b5`](https://github.com/etclabscore/core-geth/commit/fe915b3b54e485b191e94e47b6313e42440e7377) | [accounts/external, signer/core: preserve set-code auth list (#35307)](#c36) | adapted pick | [`d5e5111d3`](https://github.com/ethereum/go-ethereum/commit/d5e5111d3eeba19cb9b3998bf01199f3b19b58db) ([#35307](https://github.com/ethereum/go-ethereum/pull/35307)) | +50 −9 |
-| 37 | [`a157161c2`](https://github.com/etclabscore/core-geth/commit/a157161c2217eadfe4328e2a013889d92bf4d551) | graphql: fix GasPrice for blob and setcode transactions (#33542) | identical pick | [`a32851fac`](https://github.com/ethereum/go-ethereum/commit/a32851fac9e97ed2af6eec2238a07f03e1205b16) ([#33542](https://github.com/ethereum/go-ethereum/pull/33542)) | +1 −1 |
-| 38 | [`37dcb1183`](https://github.com/etclabscore/core-geth/commit/37dcb1183db3c8a837288595d6da1ff5cc07778c) | core/types: fix panic on invalid signature length (#33647) | identical pick | [`8fad02ac6`](https://github.com/ethereum/go-ethereum/commit/8fad02ac63a1c0972f47b7c5b41d5577fa4d2932) ([#33647](https://github.com/ethereum/go-ethereum/pull/33647)) | +17 −8 |
-| 39 | [`44ed0e6a6`](https://github.com/etclabscore/core-geth/commit/44ed0e6a68a9757fb8c1990968280573521abf0c) | [core/types: validate yParity when decoding authorizations from JSON (#35761)](#c39) | equivalent pick | [`5cac7ff29`](https://github.com/ethereum/go-ethereum/commit/5cac7ff2903fbf4f7aae188caf167a90efb128a9) ([#35761](https://github.com/ethereum/go-ethereum/pull/35761)) | +27 −4 |
-| 40 | [`ea368a212`](https://github.com/etclabscore/core-geth/commit/ea368a2126b632bc7806e2274b5059da86a78a7f) | [core/types, internal/ethapi: allow non-canonical authorization yParity when decoding (#36024)](#c40) | equivalent pick | [`3dee18e71`](https://github.com/ethereum/go-ethereum/commit/3dee18e7108cf3121a977adb2e2b13a8b59c19be) ([#36024](https://github.com/ethereum/go-ethereum/pull/36024)) | +13 −6 |
-| 41 | [`4ee3973d9`](https://github.com/etclabscore/core-geth/commit/4ee3973d9a60a192040b8d137dd1450324cd0b09) | [crypto: reject recovery ids above 3 in nocgo ecrecover (#36132)](#c41) | equivalent pick | [`8059ff8be`](https://github.com/ethereum/go-ethereum/commit/8059ff8beb3170eb8b977169ac51bb0423c97ee1) ([#36132](https://github.com/ethereum/go-ethereum/pull/36132)) | +5 −0 |
-| 42 | [`414c752f3`](https://github.com/etclabscore/core-geth/commit/414c752f3185a05b3e8636b45b459f2e2532aee7) | [ethclient: allow passing AuthorizationList to calls (#31198)](#c42) | equivalent pick | [`846c14e21`](https://github.com/ethereum/go-ethereum/commit/846c14e21f5f7ceffe47898a34a520895b1b0f11) ([#31198](https://github.com/ethereum/go-ethereum/pull/31198)) | +9 −0 |
-| 43 | [`a33025a33`](https://github.com/etclabscore/core-geth/commit/a33025a339a8feeb1e50b5d728c32e9483bd9fc3) | [cmd/evm: run the set code checks in t9n (#36192)](#c43) | adapted pick (partial) | [`afc39ecb8`](https://github.com/ethereum/go-ethereum/commit/afc39ecb8a5cf1506b4bd05f31c14858d976883a) ([#36192](https://github.com/ethereum/go-ethereum/pull/36192)) | +8 −0 |
-| 44 | [`40620de89`](https://github.com/etclabscore/core-geth/commit/40620de89ae0e6523c8f4766a8bddaea3e341ade) | [core/txpool/legacypool: don't treat accounts missing from the state as delegated](#c44) | own code |  | +2 −1 |
-| 45 | [`91e199686`](https://github.com/etclabscore/core-geth/commit/91e1996866754fd991f857b886d6764c7bb85567) | [internal/ethapi: validate set code args where core-geth builds them early](#c45) | own code |  | +8 −0 |
-| 46 | [`a54c71443`](https://github.com/etclabscore/core-geth/commit/a54c71443590da1d96e7492c4ea8bcdf0ee301a7) | [internal/ethapi: accept zero fees when the base fee is zero](#c46) | own code |  | +13 −2 |
-| 47 | [`f5b8adc4f`](https://github.com/etclabscore/core-geth/commit/f5b8adc4f5fec8de626171e011c1dcd0d542158d) | [eth/tracers: prestate lookup EIP7702 delegation account (#32080)](#c47) | adapted pick | [`0b21c4a63`](https://github.com/ethereum/go-ethereum/commit/0b21c4a63300ec883fb1a56c39adca1291794253) ([#32080](https://github.com/ethereum/go-ethereum/pull/32080)) | +17 −0 |
-| 48 | [`890832803`](https://github.com/etclabscore/core-geth/commit/8908328039467c7c1ff28d25bc2c699f85ce9823) | [eth/tracers: fix prestateTracer for EIP-6780 SELFDESTRUCT (#33050)](#c48) | adapted pick | [`e6d34c1fe`](https://github.com/ethereum/go-ethereum/commit/e6d34c1fee407e77b1ea573346336a4b57c94a8b) ([#33050](https://github.com/ethereum/go-ethereum/pull/33050)) | +10 −1 |
-| 49 | [`c300a5926`](https://github.com/etclabscore/core-geth/commit/c300a5926f5dca6430973ae868098f8b5f9d1ff8) | eth/tracers: add ETC Wasp tests for the prestate tracer | own tests |  | +0 −0 |
-| 50 | [`e12ee5f41`](https://github.com/etclabscore/core-geth/commit/e12ee5f4135583475b9722e4206644c78a3aed81) | [eth/tracers/native: apply EIP-6780 to SELFDESTRUCT in the state diff tracer](#c50) | own code |  | +14 −1 |
-| 51 | [`36b998058`](https://github.com/etclabscore/core-geth/commit/36b998058ef19602c24eda91c9093e40054b6d98) | tests, core: enable EIP-1153 and EIP-5656 in the ETC Wasp test configs | own tests |  | +0 −0 |
-| 52 | [`339b9020b`](https://github.com/etclabscore/core-geth/commit/339b9020b79a2bee1fd59cfb54c7652865620b81) | core: test EIP-1153 with EIP-7702 delegation on ETC Wasp | own tests |  | +0 −0 |
-| 53 | [`a93ddde4a`](https://github.com/etclabscore/core-geth/commit/a93ddde4a372611b49267d5aefef15031b264d7c) | tests: replay Cancun EIP-1153 and EIP-5656 state tests on ETC Wasp | own tests |  | +0 −0 |
-| 54 | [`455dac604`](https://github.com/etclabscore/core-geth/commit/455dac604c4f62dee18ee3e4f16d1dd7c0da2de5) | [params: list the Wasp transitions for Classic and Mordor](#c54) | own code |  | +24 −0 |
-| 55 | [`756b0944f`](https://github.com/etclabscore/core-geth/commit/756b0944ff9a3091221e167417fa82828b3e8fac) | [params: read waspBlock in the Ethereum Classic genesis format](#c55) | own code |  | +3 −0 |
-| 56 | [`42b6dae31`](https://github.com/etclabscore/core-geth/commit/42b6dae31b63665d881997969c6885018ad4853d) | [build: run the Wasp ECES fixtures](#c56) | own code |  | +3 −3 |
+| 1 | [`449c10539`](https://github.com/etclabscore/core-geth/commit/449c105392df01b66367cea20d2de008f63fe2e5) | [consensus/misc: hardening header verification (#33860)](#c01) | adapted pick | [`550ca91b1`](https://github.com/ethereum/go-ethereum/commit/550ca91b179493e5c0394ee644efed3deefb890e) ([#33860](https://github.com/ethereum/go-ethereum/pull/33860)) | +4 −0 |
+| 2 | [`7e031b556`](https://github.com/etclabscore/core-geth/commit/7e031b55613ca4e8cd809764a95ff8dede5deac5) | [params, consensus, core: make EIP-1559 elasticity and initial base fee configurable](#c02) | own code |  | +148 −7 |
+| 3 | [`5dbd572ec`](https://github.com/etclabscore/core-geth/commit/5dbd572ec1cb2140afaa274d2e2cc8fb72ee8b0e) | miner: test the gas limit at the EIP-1559 fork block | own tests |  | +0 −0 |
+| 4 | [`56388ae7a`](https://github.com/etclabscore/core-geth/commit/56388ae7ae16c53f10264ea31f78a2df79f4e247) | [core/state: remove account reset operation v2 (#29520)](#c04) | adapted pick | [`0d4c38865`](https://github.com/ethereum/go-ethereum/commit/0d4c38865e9cda492e71221c4c429d9b1bec8ac5) ([#29520](https://github.com/ethereum/go-ethereum/pull/29520)) | +49 −10 |
+| 5 | [`04d3a079a`](https://github.com/etclabscore/core-geth/commit/04d3a079ad9890383b4ce8662bbad4bb913a0890) | [all: implement eip-7702 set code tx (#30078)](#c05) | adapted pick | [`f808d7357`](https://github.com/ethereum/go-ethereum/commit/f808d7357ed4076b224a8c6fe47893ce022f9409) ([#30078](https://github.com/ethereum/go-ethereum/pull/30078)) | +943 −52 |
+| 6 | [`6b20d8e41`](https://github.com/etclabscore/core-geth/commit/6b20d8e41188b15e69c1f798d5745e68c564b744) | all: add ETC Wasp tests for EIP-7702 | own tests |  | +0 −0 |
+| 7 | [`5b53a3129`](https://github.com/etclabscore/core-geth/commit/5b53a31299b8c559503466e3f01affb0bcd0fd18) | [core/types, internal/ethapi: fixes for prague RPC encoding (#30926)](#c07) | adapted pick | [`06dfb4236`](https://github.com/ethereum/go-ethereum/commit/06dfb42365a33b4d47af9731892de2eb4e3b6f19) ([#30926](https://github.com/ethereum/go-ethereum/pull/30926)) | +11 −8 |
+| 8 | [`170dffe18`](https://github.com/etclabscore/core-geth/commit/170dffe18fdccb52e3b913e2d4aa1780b38c93be) | [core/types: updates for EIP-7702 API functions (#30933)](#c08) | adapted pick | [`9d4b29f29`](https://github.com/ethereum/go-ethereum/commit/9d4b29f291652c1f681afd616d4427bfedf08c7a) ([#30933](https://github.com/ethereum/go-ethereum/pull/30933)) | +85 −91 |
+| 9 | [`c35c9b840`](https://github.com/etclabscore/core-geth/commit/c35c9b840daf741feca8f1f48d876d8a57a3bb80) | core/types: rename SetCodeAuthorization 'v' to 'yParity' | identical pick | [`73a4ecf67`](https://github.com/ethereum/go-ethereum/commit/73a4ecf675f6714e1fdf49904ce9426841de2e02) | +4 −4 |
+| 10 | [`fcdc731eb`](https://github.com/etclabscore/core-geth/commit/fcdc731eb15d8556dc8fdde4b5d5599fec9b30b2) | [core, core/types: rename AuthList to SetCodeAuthorizations (#30935)](#c10) | adapted pick | [`f1e6372ee`](https://github.com/ethereum/go-ethereum/commit/f1e6372eeadf02f46e0930eeb58910b84f3655dd) ([#30935](https://github.com/ethereum/go-ethereum/pull/30935)) | +50 −50 |
+| 11 | [`0a5309081`](https://github.com/etclabscore/core-geth/commit/0a5309081af0b7073f4cb1dfa0074a62a8ed7d0f) | [core/types: change SetCodeTx.ChainID to uint256 (#30982)](#c11) | adapted pick | [`04a336aee`](https://github.com/ethereum/go-ethereum/commit/04a336aee8a911504b2bacc3fb755d726829b235) ([#30982](https://github.com/ethereum/go-ethereum/pull/30982)) | +33 −27 |
+| 12 | [`b7c539e55`](https://github.com/etclabscore/core-geth/commit/b7c539e55d28b84ad065fff333f66c29a83a5cc6) | core: add ETC Wasp tests for EIP-7702 authorizations | own tests |  | +0 −0 |
+| 13 | [`e51c65ab8`](https://github.com/etclabscore/core-geth/commit/e51c65ab855e2bdeb724c77451a3ce07c698638c) | core/types: correct chainId check for pragueSigner (#31032) | identical pick | [`17199daa7`](https://github.com/ethereum/go-ethereum/commit/17199daa76590b581dfcc28d500fcbb6105c7e69) ([#31032](https://github.com/ethereum/go-ethereum/pull/31032)) | +2 −2 |
+| 14 | [`a2a196138`](https://github.com/etclabscore/core-geth/commit/a2a196138a5dd1e06f16a0eb96a09bbc158b379d) | core/types: initialize ChainID in SetCodeTx copy method (#31054) | identical pick | [`530adfc8e`](https://github.com/ethereum/go-ethereum/commit/530adfc8e3ef9c8b6356facecdec10b30fb81d7d) ([#31054](https://github.com/ethereum/go-ethereum/pull/31054)) | +4 −1 |
+| 15 | [`4a38ecdb5`](https://github.com/etclabscore/core-geth/commit/4a38ecdb575d5373d5ce3b640c420ebde95879d6) | [core/vm: EXTCODE* return delegation designator for 7702 (#31089)](#c15) | adapted pick | [`a50cac5bb`](https://github.com/ethereum/go-ethereum/commit/a50cac5bbe1aeb6fdd74f02a83cea5a459bcab19) ([#31089](https://github.com/ethereum/go-ethereum/pull/31089)) | +0 −60 |
+| 16 | [`c309ced31`](https://github.com/etclabscore/core-geth/commit/c309ced3112ddae0df886cfa212a22c352974b8b) | core: add ETC Wasp test for EXTCODE* on delegated accounts | own tests |  | +0 −0 |
+| 17 | [`590fc1517`](https://github.com/etclabscore/core-geth/commit/590fc15179a1bfab755135797d8dde5625faf15e) | [core: exempt delegation designators from the EOA check only from Prague (#36178)](#c17) | adapted pick | [`7a56135d7`](https://github.com/ethereum/go-ethereum/commit/7a56135d76f3ec4080b9dbdb4be1b94abf6adffa) ([#36178](https://github.com/ethereum/go-ethereum/pull/36178)) | +3 −1 |
+| 18 | [`00b0bfb90`](https://github.com/etclabscore/core-geth/commit/00b0bfb90a1d0c7919b69ab330eaa9de44157b00) | [core/types: reduce allocs in transaction signing (#31258)](#c18) | equivalent pick | [`b47e4d5b3`](https://github.com/ethereum/go-ethereum/commit/b47e4d5b38b34c045cb10af6c0b5603c285310cd) ([#31258](https://github.com/ethereum/go-ethereum/pull/31258)) | +88 −64 |
+| 19 | [`6a21d8363`](https://github.com/etclabscore/core-geth/commit/6a21d8363d71057cac0d10d160474e000d600b71) | [core/types: cleanup tx signer logic (#31434)](#c19) | adapted pick | [`80b8d7a13`](https://github.com/ethereum/go-ethereum/commit/80b8d7a13c20254a9cfb9f7cbca1ab00aa6a3b50) ([#31434](https://github.com/ethereum/go-ethereum/pull/31434)) | +140 −217 |
+| 20 | [`af4fb1fce`](https://github.com/etclabscore/core-geth/commit/af4fb1fcea2f1937bd0166a0459ff2e3374af0e5) | core, core/types: add ETC Wasp tests for signer tx types | own tests |  | +0 −0 |
+| 21 | [`f2af97318`](https://github.com/etclabscore/core-geth/commit/f2af97318a845a86a7176c4e10ee28753b4893c3) | [core: add fork validation in state transition (#35588)](#c21) | adapted pick | [`2dfea58b9`](https://github.com/ethereum/go-ethereum/commit/2dfea58b921acd6bd17771a43871c7392bc23054) ([#35588](https://github.com/ethereum/go-ethereum/pull/35588)) | +10 −0 |
+| 22 | [`d97ed1c71`](https://github.com/etclabscore/core-geth/commit/d97ed1c71bbc5e6d36046144472cc2128b7a80ab) | [core/txpool/legacypool: add support for SetCode transactions (#31073)](#c22) | adapted pick | [`cdb66c89d`](https://github.com/ethereum/go-ethereum/commit/cdb66c89d6f8de3afd5e8d72bb5a0e3f46c27362) ([#31073](https://github.com/ethereum/go-ethereum/pull/31073)) | +126 −7 |
+| 23 | [`acd2cd888`](https://github.com/etclabscore/core-geth/commit/acd2cd8884a2b3092a7d196b9b1dd779d38b7789) | core/txpool/legacypool: add ETC Wasp tests | own tests |  | +0 −0 |
+| 24 | [`74782e846`](https://github.com/etclabscore/core-geth/commit/74782e846aaed1f4f2f23b6d87bf9634055ba044) | core/txpool/legacypool: add setCodeTx reorg test (#31206) | identical pick | [`c8781be76`](https://github.com/ethereum/go-ethereum/commit/c8781be76277e5ef8c8d6933aeb21ea6f34013bd) ([#31206](https://github.com/ethereum/go-ethereum/pull/31206)) | +0 −0 |
+| 25 | [`473f5928f`](https://github.com/etclabscore/core-geth/commit/473f5928f6b343858fec9cad83be92a8e182e4f1) | [core/txpool: move setcode tx validation into legacyPool (#31209)](#c25) | equivalent pick | [`9211a0e3e`](https://github.com/ethereum/go-ethereum/commit/9211a0e3ec778680916d52b6345f23bf262cfc0f) ([#31209](https://github.com/ethereum/go-ethereum/pull/31209)) | +59 −57 |
+| 26 | [`d27b094cb`](https://github.com/etclabscore/core-geth/commit/d27b094cbb37ddea0df5090c5817bdde9577e03c) | [core/txpool: fix error logs flood caused by removeAuthorities (#31249)](#c26) | equivalent pick | [`fc4dd183e`](https://github.com/ethereum/go-ethereum/commit/fc4dd183e9327af9b5443fdea0bfbf68f041826e) ([#31249](https://github.com/ethereum/go-ethereum/pull/31249)) | +14 −5 |
+| 27 | [`fe325dc34`](https://github.com/etclabscore/core-geth/commit/fe325dc34e276d6c104068a62f0462da3e8d73a8) | core/txpool/legacypool: reject gapped tx from delegated account (#31430) | identical pick | [`7fed9584b`](https://github.com/ethereum/go-ethereum/commit/7fed9584b5426be5db6d7b0198acdec6515d9c81) ([#31430](https://github.com/ethereum/go-ethereum/pull/31430)) | +32 −22 |
+| 28 | [`437715598`](https://github.com/etclabscore/core-geth/commit/43771559846185c06e66308afce023fd4f756a04) | core/txpool/legacypool: fix data race in checkDelegationLimit (#31475) | identical pick | [`141968a48`](https://github.com/ethereum/go-ethereum/commit/141968a48b45bf343c5921057eca158df5d3c96e) ([#31475](https://github.com/ethereum/go-ethereum/pull/31475)) | +8 −1 |
+| 29 | [`e00b663ff`](https://github.com/etclabscore/core-geth/commit/e00b663ff90f6a739a2f545f9dd28844b3be6c90) | [core/txpool: allow tx and authority regardless of admission order (#31373)](#c29) | adapted pick | [`0c2ad0767`](https://github.com/ethereum/go-ethereum/commit/0c2ad076734e87fcc008e4718ba7b1f4f881b1fa) ([#31373](https://github.com/ethereum/go-ethereum/pull/31373)) | +10 −2 |
+| 30 | [`c2907baf3`](https://github.com/etclabscore/core-geth/commit/c2907baf3f29b00b1ea4545e3d2c30531a966939) | [internal/ethapi: exclude 7702 authorities from result in eth_createAccessList (#31336)](#c30) | adapted pick | [`c49aadc4b`](https://github.com/ethereum/go-ethereum/commit/c49aadc4b628c55da9948b0a1f37f487129ce28a) ([#31336](https://github.com/ethereum/go-ethereum/pull/31336)) | +29 −12 |
+| 31 | [`f9b0243c2`](https://github.com/etclabscore/core-geth/commit/f9b0243c23e70771d111fe7cf7ed2fde10382360) | [internal/ethapi: include AuthorizationList in gas estimation (#33849)](#c31) | equivalent pick | [`1625064c6`](https://github.com/ethereum/go-ethereum/commit/1625064c689ecb05f84a780d81b29e34c7b3fc7c) ([#33849](https://github.com/ethereum/go-ethereum/pull/33849)) | +1 −0 |
+| 32 | [`12001c44a`](https://github.com/etclabscore/core-geth/commit/12001c44a059d4fb906a364a89fbce3795470e75) | internal/ethapi: add ETC Wasp tests for calls with an authorization list | own tests |  | +0 −0 |
+| 33 | [`8486bf2be`](https://github.com/etclabscore/core-geth/commit/8486bf2bec6e5c702f97685eb5a1b98469712b56) | internal: SetCodeTx tx.To must not be nil (#35094) | identical pick | [`ff45d1dd7`](https://github.com/ethereum/go-ethereum/commit/ff45d1dd7b918d07481c8da7dddc00377224b969) ([#35094](https://github.com/ethereum/go-ethereum/pull/35094)) | +3 −0 |
+| 34 | [`0c9c79d09`](https://github.com/etclabscore/core-geth/commit/0c9c79d090ff15a4806b6dd6b6705d5bb64c75e1) | internal/ethapi: reject gasPrice together with authorizationList (#35320) | identical pick | [`2133e014a`](https://github.com/ethereum/go-ethereum/commit/2133e014ae24553561066cd1c4677eeff5f986a8) ([#35320](https://github.com/ethereum/go-ethereum/pull/35320)) | +6 −0 |
+| 35 | [`b30788edc`](https://github.com/etclabscore/core-geth/commit/b30788edc29e68d133400ad6daf9aa117b377d3d) | [internal/ethapi: reject blob and setcode call args without "to" (#35695)](#c35) | adapted pick | [`a37c97d9d`](https://github.com/ethereum/go-ethereum/commit/a37c97d9d9da65d9330077bdb4db5a05d61b5240) ([#35695](https://github.com/ethereum/go-ethereum/pull/35695)) | +12 −1 |
+| 36 | [`2b7400734`](https://github.com/etclabscore/core-geth/commit/2b740073402f2a5001f3efe7694ba2e00450fc8c) | [accounts/external, signer/core: preserve set-code auth list (#35307)](#c36) | adapted pick | [`d5e5111d3`](https://github.com/ethereum/go-ethereum/commit/d5e5111d3eeba19cb9b3998bf01199f3b19b58db) ([#35307](https://github.com/ethereum/go-ethereum/pull/35307)) | +50 −9 |
+| 37 | [`2253368af`](https://github.com/etclabscore/core-geth/commit/2253368af67ce908541836d7551def0e4e9b1504) | graphql: fix GasPrice for blob and setcode transactions (#33542) | identical pick | [`a32851fac`](https://github.com/ethereum/go-ethereum/commit/a32851fac9e97ed2af6eec2238a07f03e1205b16) ([#33542](https://github.com/ethereum/go-ethereum/pull/33542)) | +1 −1 |
+| 38 | [`00d281705`](https://github.com/etclabscore/core-geth/commit/00d281705bab92394d68ce784ae4082d54cdf889) | core/types: fix panic on invalid signature length (#33647) | identical pick | [`8fad02ac6`](https://github.com/ethereum/go-ethereum/commit/8fad02ac63a1c0972f47b7c5b41d5577fa4d2932) ([#33647](https://github.com/ethereum/go-ethereum/pull/33647)) | +17 −8 |
+| 39 | [`927c98d00`](https://github.com/etclabscore/core-geth/commit/927c98d003e8aa5276cf0ec7a80d599da77dccba) | [core/types: validate yParity when decoding authorizations from JSON (#35761)](#c39) | equivalent pick | [`5cac7ff29`](https://github.com/ethereum/go-ethereum/commit/5cac7ff2903fbf4f7aae188caf167a90efb128a9) ([#35761](https://github.com/ethereum/go-ethereum/pull/35761)) | +27 −4 |
+| 40 | [`8072cb5c3`](https://github.com/etclabscore/core-geth/commit/8072cb5c38465255c2c7063cd7172518f84850ed) | [core/types, internal/ethapi: allow non-canonical authorization yParity when decoding (#36024)](#c40) | equivalent pick | [`3dee18e71`](https://github.com/ethereum/go-ethereum/commit/3dee18e7108cf3121a977adb2e2b13a8b59c19be) ([#36024](https://github.com/ethereum/go-ethereum/pull/36024)) | +13 −6 |
+| 41 | [`0a9ebc654`](https://github.com/etclabscore/core-geth/commit/0a9ebc6548d5d1a744ff78bbd4cb6eb4c22417af) | [crypto: reject recovery ids above 3 in nocgo ecrecover (#36132)](#c41) | equivalent pick | [`8059ff8be`](https://github.com/ethereum/go-ethereum/commit/8059ff8beb3170eb8b977169ac51bb0423c97ee1) ([#36132](https://github.com/ethereum/go-ethereum/pull/36132)) | +5 −0 |
+| 42 | [`dfe75a578`](https://github.com/etclabscore/core-geth/commit/dfe75a57892cc774f73464c06c8932e3e0a07913) | [ethclient: allow passing AuthorizationList to calls (#31198)](#c42) | equivalent pick | [`846c14e21`](https://github.com/ethereum/go-ethereum/commit/846c14e21f5f7ceffe47898a34a520895b1b0f11) ([#31198](https://github.com/ethereum/go-ethereum/pull/31198)) | +9 −0 |
+| 43 | [`7ad9e2997`](https://github.com/etclabscore/core-geth/commit/7ad9e2997adcf25fcbb7793accad1af2592b6340) | [cmd/evm: run the set code checks in t9n (#36192)](#c43) | adapted pick (partial) | [`afc39ecb8`](https://github.com/ethereum/go-ethereum/commit/afc39ecb8a5cf1506b4bd05f31c14858d976883a) ([#36192](https://github.com/ethereum/go-ethereum/pull/36192)) | +8 −0 |
+| 44 | [`3fb2a93fa`](https://github.com/etclabscore/core-geth/commit/3fb2a93faec614b4ed4bd34491875c3ba7f5333d) | [core/txpool/legacypool: don't treat accounts missing from the state as delegated](#c44) | own code |  | +2 −1 |
+| 45 | [`1a29c2ea6`](https://github.com/etclabscore/core-geth/commit/1a29c2ea6cd667c8d3315dad0a8fcf16c1610f12) | [internal/ethapi: validate set code args where core-geth builds them early](#c45) | own code |  | +8 −0 |
+| 46 | [`170a38e7f`](https://github.com/etclabscore/core-geth/commit/170a38e7f912a49569602d233c941ba4cbc3c513) | [internal/ethapi: accept zero fees when the base fee is zero](#c46) | own code |  | +13 −2 |
+| 47 | [`f8606ced9`](https://github.com/etclabscore/core-geth/commit/f8606ced9bb53d9dae792d77c571a3320282afe5) | [eth/tracers: prestate lookup EIP7702 delegation account (#32080)](#c47) | adapted pick | [`0b21c4a63`](https://github.com/ethereum/go-ethereum/commit/0b21c4a63300ec883fb1a56c39adca1291794253) ([#32080](https://github.com/ethereum/go-ethereum/pull/32080)) | +17 −0 |
+| 48 | [`5e4465649`](https://github.com/etclabscore/core-geth/commit/5e4465649c3156661ab2adb3f5a791c29539905a) | [eth/tracers: fix prestateTracer for EIP-6780 SELFDESTRUCT (#33050)](#c48) | adapted pick | [`e6d34c1fe`](https://github.com/ethereum/go-ethereum/commit/e6d34c1fee407e77b1ea573346336a4b57c94a8b) ([#33050](https://github.com/ethereum/go-ethereum/pull/33050)) | +10 −1 |
+| 49 | [`139246553`](https://github.com/etclabscore/core-geth/commit/139246553e8268103fa00622a12aa0daf6d8901f) | eth/tracers: add ETC Wasp tests for the prestate tracer | own tests |  | +0 −0 |
+| 50 | [`bb141caa5`](https://github.com/etclabscore/core-geth/commit/bb141caa54070d181f097e66064636c91e3992f0) | [eth/tracers/native: apply EIP-6780 to SELFDESTRUCT in the state diff tracer](#c50) | own code |  | +14 −1 |
+| 51 | [`522d12f3a`](https://github.com/etclabscore/core-geth/commit/522d12f3ac336f352f64129e76b6e0ab2a23dc16) | tests, core: enable EIP-1153 and EIP-5656 in the ETC Wasp test configs | own tests |  | +0 −0 |
+| 52 | [`b52765eef`](https://github.com/etclabscore/core-geth/commit/b52765eef42ae898f7f6ef046d75e9922d36acd1) | core: test EIP-1153 with EIP-7702 delegation on ETC Wasp | own tests |  | +0 −0 |
+| 53 | [`ab29add5b`](https://github.com/etclabscore/core-geth/commit/ab29add5b1c9d3ec6e5d7344da70e4da5014ff68) | tests: replay Cancun EIP-1153 and EIP-5656 state tests on ETC Wasp | own tests |  | +0 −0 |
+| 54 | [`36975502d`](https://github.com/etclabscore/core-geth/commit/36975502d144667c1ff3b0e03544c41132a50d6b) | [params: list the Wasp transitions for Classic and Mordor](#c54) | own code |  | +24 −0 |
+| 55 | [`423e83b8e`](https://github.com/etclabscore/core-geth/commit/423e83b8e67fbd49c7c6ee1e49c884e26cd8f97b) | [params: read waspBlock in the Ethereum Classic genesis format](#c55) | own code |  | +3 −0 |
+| 56 | [`b3172fd03`](https://github.com/etclabscore/core-geth/commit/b3172fd033cf99f0cf9797e190110ff0de766d80) | [build: run the Wasp ECES fixtures](#c56) | own code |  | +3 −3 |
 
 ## Commits
 
@@ -103,7 +103,7 @@ Adapted picks, own code and equivalent picks, in branch order. Identical picks a
 <a id="c01"></a>
 ### 1. consensus/misc: hardening header verification (#33860)
 
-Adapted pick. Commit [`3a6cf2d9ef0e`](https://github.com/etclabscore/core-geth/commit/3a6cf2d9ef0e8115cb25e1762f37c6da5e1fad51), from [`550ca91b1`](https://github.com/ethereum/go-ethereum/commit/550ca91b179493e5c0394ee644efed3deefb890e) ([#33860](https://github.com/ethereum/go-ethereum/pull/33860)).
+Adapted pick. Commit [`449c105392df`](https://github.com/etclabscore/core-geth/commit/449c105392df01b66367cea20d2de008f63fe2e5), from [`550ca91b1`](https://github.com/ethereum/go-ethereum/commit/550ca91b179493e5c0394ee644efed3deefb890e) ([#33860](https://github.com/ethereum/go-ethereum/pull/33860)).
 
 **What upstream does**
 
@@ -147,7 +147,7 @@ Interdiff: 1 lines only in core-geth, 1 only in upstream.
 <a id="c02"></a>
 ### 2. params, consensus, core: make EIP-1559 elasticity and initial base fee configurable
 
-Own code. Commit [`50b399b0830c`](https://github.com/etclabscore/core-geth/commit/50b399b0830c3bfeeeaad4fce608b0924fd76bc6).
+Own code. Commit [`7e031b55613c`](https://github.com/etclabscore/core-geth/commit/7e031b55613ca4e8cd809764a95ff8dede5deac5).
 
 **Rationale**
 
@@ -490,7 +490,7 @@ index 64574a375..f61eaabbc 100644
 <a id="c04"></a>
 ### 4. core/state: remove account reset operation v2 (#29520)
 
-Adapted pick. Commit [`5b63536ad951`](https://github.com/etclabscore/core-geth/commit/5b63536ad951694aac2b5612956663434fd0f3b4), from [`0d4c38865`](https://github.com/ethereum/go-ethereum/commit/0d4c38865e9cda492e71221c4c429d9b1bec8ac5) ([#29520](https://github.com/ethereum/go-ethereum/pull/29520)).
+Adapted pick. Commit [`56388ae7ae16`](https://github.com/etclabscore/core-geth/commit/56388ae7ae16c53f10264ea31f78a2df79f4e247), from [`0d4c38865`](https://github.com/ethereum/go-ethereum/commit/0d4c38865e9cda492e71221c4c429d9b1bec8ac5) ([#29520](https://github.com/ethereum/go-ethereum/pull/29520)).
 
 **What upstream does**
 
@@ -1128,7 +1128,7 @@ Interdiff: 4 lines only in core-geth, 446 only in upstream.
 <a id="c05"></a>
 ### 5. all: implement eip-7702 set code tx (#30078)
 
-Adapted pick. Commit [`277a9a98fa3c`](https://github.com/etclabscore/core-geth/commit/277a9a98fa3cc0b296605012cdaeb5326bf7047e), from [`f808d7357`](https://github.com/ethereum/go-ethereum/commit/f808d7357ed4076b224a8c6fe47893ce022f9409) ([#30078](https://github.com/ethereum/go-ethereum/pull/30078)).
+Adapted pick. Commit [`04d3a079ad98`](https://github.com/etclabscore/core-geth/commit/04d3a079ad9890383b4ce8662bbad4bb913a0890), from [`f808d7357`](https://github.com/ethereum/go-ethereum/commit/f808d7357ed4076b224a8c6fe47893ce022f9409) ([#30078](https://github.com/ethereum/go-ethereum/pull/30078)).
 
 **What upstream does**
 
@@ -1685,7 +1685,7 @@ Interdiff: 138 lines only in core-geth, 60 only in upstream.
 <a id="c07"></a>
 ### 7. core/types, internal/ethapi: fixes for prague RPC encoding (#30926)
 
-Adapted pick. Commit [`f78e4ea2f666`](https://github.com/etclabscore/core-geth/commit/f78e4ea2f666c42a54afc748b0aa42064cad0694), from [`06dfb4236`](https://github.com/ethereum/go-ethereum/commit/06dfb42365a33b4d47af9731892de2eb4e3b6f19) ([#30926](https://github.com/ethereum/go-ethereum/pull/30926)).
+Adapted pick. Commit [`5b53a31299b8`](https://github.com/etclabscore/core-geth/commit/5b53a31299b8c559503466e3f01affb0bcd0fd18), from [`06dfb4236`](https://github.com/ethereum/go-ethereum/commit/06dfb42365a33b4d47af9731892de2eb4e3b6f19) ([#30926](https://github.com/ethereum/go-ethereum/pull/30926)).
 
 **What upstream does**
 
@@ -1746,7 +1746,7 @@ Interdiff: 0 lines only in core-geth, 0 only in upstream.
 <a id="c08"></a>
 ### 8. core/types: updates for EIP-7702 API functions (#30933)
 
-Adapted pick. Commit [`af4ec597c4af`](https://github.com/etclabscore/core-geth/commit/af4ec597c4af631eb52ea937399e6b5af3a026a1), from [`9d4b29f29`](https://github.com/ethereum/go-ethereum/commit/9d4b29f291652c1f681afd616d4427bfedf08c7a) ([#30933](https://github.com/ethereum/go-ethereum/pull/30933)).
+Adapted pick. Commit [`170dffe18fdc`](https://github.com/etclabscore/core-geth/commit/170dffe18fdccb52e3b913e2d4aa1780b38c93be), from [`9d4b29f29`](https://github.com/ethereum/go-ethereum/commit/9d4b29f291652c1f681afd616d4427bfedf08c7a) ([#30933](https://github.com/ethereum/go-ethereum/pull/30933)).
 
 **What upstream does**
 
@@ -1836,7 +1836,7 @@ Interdiff: 6 lines only in core-geth, 8 only in upstream.
 <a id="c10"></a>
 ### 10. core, core/types: rename AuthList to SetCodeAuthorizations (#30935)
 
-Adapted pick. Commit [`4f2ec49c8ae5`](https://github.com/etclabscore/core-geth/commit/4f2ec49c8ae5e96bef629cdafda4cb537e7db722), from [`f1e6372ee`](https://github.com/ethereum/go-ethereum/commit/f1e6372eeadf02f46e0930eeb58910b84f3655dd) ([#30935](https://github.com/ethereum/go-ethereum/pull/30935)).
+Adapted pick. Commit [`fcdc731eb15d`](https://github.com/etclabscore/core-geth/commit/fcdc731eb15d8556dc8fdde4b5d5599fec9b30b2), from [`f1e6372ee`](https://github.com/ethereum/go-ethereum/commit/f1e6372eeadf02f46e0930eeb58910b84f3655dd) ([#30935](https://github.com/ethereum/go-ethereum/pull/30935)).
 
 **What upstream does**
 
@@ -1986,7 +1986,7 @@ Interdiff: 18 lines only in core-geth, 24 only in upstream.
 <a id="c11"></a>
 ### 11. core/types: change SetCodeTx.ChainID to uint256 (#30982)
 
-Adapted pick. Commit [`a971930f059f`](https://github.com/etclabscore/core-geth/commit/a971930f059f7109e62ad22e3972af70716aa509), from [`04a336aee`](https://github.com/ethereum/go-ethereum/commit/04a336aee8a911504b2bacc3fb755d726829b235) ([#30982](https://github.com/ethereum/go-ethereum/pull/30982)).
+Adapted pick. Commit [`0a5309081af0`](https://github.com/etclabscore/core-geth/commit/0a5309081af0b7073f4cb1dfa0074a62a8ed7d0f), from [`04a336aee`](https://github.com/ethereum/go-ethereum/commit/04a336aee8a911504b2bacc3fb755d726829b235) ([#30982](https://github.com/ethereum/go-ethereum/pull/30982)).
 
 **What upstream does**
 
@@ -2042,7 +2042,7 @@ Interdiff: 2 lines only in core-geth, 2 only in upstream.
 <a id="c15"></a>
 ### 15. core/vm: EXTCODE* return delegation designator for 7702 (#31089)
 
-Adapted pick. Commit [`95c7ff5d646f`](https://github.com/etclabscore/core-geth/commit/95c7ff5d646f346e9d1b325a89c7c0d741f51e7c), from [`a50cac5bb`](https://github.com/ethereum/go-ethereum/commit/a50cac5bbe1aeb6fdd74f02a83cea5a459bcab19) ([#31089](https://github.com/ethereum/go-ethereum/pull/31089)).
+Adapted pick. Commit [`4a38ecdb575d`](https://github.com/etclabscore/core-geth/commit/4a38ecdb575d5373d5ce3b640c420ebde95879d6), from [`a50cac5bb`](https://github.com/ethereum/go-ethereum/commit/a50cac5bbe1aeb6fdd74f02a83cea5a459bcab19) ([#31089](https://github.com/ethereum/go-ethereum/pull/31089)).
 
 **What upstream does**
 
@@ -2090,7 +2090,7 @@ Interdiff: 1 lines only in core-geth, 0 only in upstream.
 <a id="c17"></a>
 ### 17. core: exempt delegation designators from the EOA check only from Prague (#36178)
 
-Adapted pick. Commit [`3a87a592a126`](https://github.com/etclabscore/core-geth/commit/3a87a592a126ca62bb799cffeb68941d3e2955de), from [`7a56135d7`](https://github.com/ethereum/go-ethereum/commit/7a56135d76f3ec4080b9dbdb4be1b94abf6adffa) ([#36178](https://github.com/ethereum/go-ethereum/pull/36178)).
+Adapted pick. Commit [`590fc15179a1`](https://github.com/etclabscore/core-geth/commit/590fc15179a1bfab755135797d8dde5625faf15e), from [`7a56135d7`](https://github.com/ethereum/go-ethereum/commit/7a56135d76f3ec4080b9dbdb4be1b94abf6adffa) ([#36178](https://github.com/ethereum/go-ethereum/pull/36178)).
 
 **What upstream does**
 
@@ -2148,7 +2148,7 @@ Interdiff: 3 lines only in core-geth, 2 only in upstream.
 <a id="c18"></a>
 ### 18. core/types: reduce allocs in transaction signing (#31258)
 
-Equivalent pick. Commit [`92c4d51855a0`](https://github.com/etclabscore/core-geth/commit/92c4d51855a080f6580579e84df16f689715eb9b), from [`b47e4d5b3`](https://github.com/ethereum/go-ethereum/commit/b47e4d5b38b34c045cb10af6c0b5603c285310cd) ([#31258](https://github.com/ethereum/go-ethereum/pull/31258)).
+Equivalent pick. Commit [`00b0bfb90a1d`](https://github.com/etclabscore/core-geth/commit/00b0bfb90a1d0c7919b69ab330eaa9de44157b00), from [`b47e4d5b3`](https://github.com/ethereum/go-ethereum/commit/b47e4d5b38b34c045cb10af6c0b5603c285310cd) ([#31258](https://github.com/ethereum/go-ethereum/pull/31258)).
 
 **Adaptation**
 
@@ -2482,7 +2482,7 @@ index 894bac10a..b8e38ef1f 100644
 <a id="c19"></a>
 ### 19. core/types: cleanup tx signer logic (#31434)
 
-Adapted pick. Commit [`c21951ee2e32`](https://github.com/etclabscore/core-geth/commit/c21951ee2e322a22f752edb61a78e085fb674bea), from [`80b8d7a13`](https://github.com/ethereum/go-ethereum/commit/80b8d7a13c20254a9cfb9f7cbca1ab00aa6a3b50) ([#31434](https://github.com/ethereum/go-ethereum/pull/31434)).
+Adapted pick. Commit [`6a21d8363d71`](https://github.com/etclabscore/core-geth/commit/6a21d8363d71057cac0d10d160474e000d600b71), from [`80b8d7a13`](https://github.com/ethereum/go-ethereum/commit/80b8d7a13c20254a9cfb9f7cbca1ab00aa6a3b50) ([#31434](https://github.com/ethereum/go-ethereum/pull/31434)).
 
 **What upstream does**
 
@@ -2807,7 +2807,7 @@ Interdiff: 97 lines only in core-geth, 37 only in upstream.
 <a id="c21"></a>
 ### 21. core: add fork validation in state transition (#35588)
 
-Adapted pick. Commit [`7f543a9a1a2f`](https://github.com/etclabscore/core-geth/commit/7f543a9a1a2fff03ea6ae061ba0db6154dbe1f31), from [`2dfea58b9`](https://github.com/ethereum/go-ethereum/commit/2dfea58b921acd6bd17771a43871c7392bc23054) ([#35588](https://github.com/ethereum/go-ethereum/pull/35588)).
+Adapted pick. Commit [`f2af97318a84`](https://github.com/etclabscore/core-geth/commit/f2af97318a845a86a7176c4e10ee28753b4893c3), from [`2dfea58b9`](https://github.com/ethereum/go-ethereum/commit/2dfea58b921acd6bd17771a43871c7392bc23054) ([#35588](https://github.com/ethereum/go-ethereum/pull/35588)).
 
 **What upstream does**
 
@@ -2880,7 +2880,7 @@ Interdiff: 3 lines only in core-geth, 3 only in upstream.
 <a id="c22"></a>
 ### 22. core/txpool/legacypool: add support for SetCode transactions (#31073)
 
-Adapted pick. Commit [`e9c4778b2e9b`](https://github.com/etclabscore/core-geth/commit/e9c4778b2e9b5bdc66bd056a1cce72871c0ef7ca), from [`cdb66c89d`](https://github.com/ethereum/go-ethereum/commit/cdb66c89d6f8de3afd5e8d72bb5a0e3f46c27362) ([#31073](https://github.com/ethereum/go-ethereum/pull/31073)).
+Adapted pick. Commit [`d97ed1c71bbc`](https://github.com/etclabscore/core-geth/commit/d97ed1c71bbc5e6d36046144472cc2128b7a80ab), from [`cdb66c89d`](https://github.com/ethereum/go-ethereum/commit/cdb66c89d6f8de3afd5e8d72bb5a0e3f46c27362) ([#31073](https://github.com/ethereum/go-ethereum/pull/31073)).
 
 **What upstream does**
 
@@ -3020,7 +3020,7 @@ Interdiff: 2 lines only in core-geth, 14 only in upstream.
 <a id="c25"></a>
 ### 25. core/txpool: move setcode tx validation into legacyPool (#31209)
 
-Equivalent pick. Commit [`f0bcf027731a`](https://github.com/etclabscore/core-geth/commit/f0bcf027731aeaa16fda354eccf243b4c2867490), from [`9211a0e3e`](https://github.com/ethereum/go-ethereum/commit/9211a0e3ec778680916d52b6345f23bf262cfc0f) ([#31209](https://github.com/ethereum/go-ethereum/pull/31209)).
+Equivalent pick. Commit [`473f5928f6b3`](https://github.com/etclabscore/core-geth/commit/473f5928f6b343858fec9cad83be92a8e182e4f1), from [`9211a0e3e`](https://github.com/ethereum/go-ethereum/commit/9211a0e3ec778680916d52b6345f23bf262cfc0f) ([#31209](https://github.com/ethereum/go-ethereum/pull/31209)).
 
 <details><summary>Full commit message</summary>
 
@@ -3251,7 +3251,7 @@ index a39023e40..2a6fca98b 100644
 <a id="c26"></a>
 ### 26. core/txpool: fix error logs flood caused by removeAuthorities (#31249)
 
-Equivalent pick. Commit [`db12f1333b58`](https://github.com/etclabscore/core-geth/commit/db12f1333b58f389bb27b176cb419f73f307e14f), from [`fc4dd183e`](https://github.com/ethereum/go-ethereum/commit/fc4dd183e9327af9b5443fdea0bfbf68f041826e) ([#31249](https://github.com/ethereum/go-ethereum/pull/31249)).
+Equivalent pick. Commit [`d27b094cbb37`](https://github.com/etclabscore/core-geth/commit/d27b094cbb37ddea0df5090c5817bdde9577e03c), from [`fc4dd183e`](https://github.com/ethereum/go-ethereum/commit/fc4dd183e9327af9b5443fdea0bfbf68f041826e) ([#31249](https://github.com/ethereum/go-ethereum/pull/31249)).
 
 **Adaptation**
 
@@ -3363,7 +3363,7 @@ index d8a3762da..64cc08a67 100644
 <a id="c29"></a>
 ### 29. core/txpool: allow tx and authority regardless of admission order (#31373)
 
-Adapted pick. Commit [`184a9aa52802`](https://github.com/etclabscore/core-geth/commit/184a9aa52802203c0cd70c5202d74e133261d6f8), from [`0c2ad0767`](https://github.com/ethereum/go-ethereum/commit/0c2ad076734e87fcc008e4718ba7b1f4f881b1fa) ([#31373](https://github.com/ethereum/go-ethereum/pull/31373)).
+Adapted pick. Commit [`e00b663ff90f`](https://github.com/etclabscore/core-geth/commit/e00b663ff90f6a739a2f545f9dd28844b3be6c90), from [`0c2ad0767`](https://github.com/ethereum/go-ethereum/commit/0c2ad076734e87fcc008e4718ba7b1f4f881b1fa) ([#31373](https://github.com/ethereum/go-ethereum/pull/31373)).
 
 **What upstream does**
 
@@ -3508,7 +3508,7 @@ Interdiff: 1 lines only in core-geth, 17 only in upstream.
 <a id="c30"></a>
 ### 30. internal/ethapi: exclude 7702 authorities from result in eth_createAccessList (#31336)
 
-Adapted pick. Commit [`d12550416663`](https://github.com/etclabscore/core-geth/commit/d12550416663de2ad0f9297af7fec87fe22c40e7), from [`c49aadc4b`](https://github.com/ethereum/go-ethereum/commit/c49aadc4b628c55da9948b0a1f37f487129ce28a) ([#31336](https://github.com/ethereum/go-ethereum/pull/31336)).
+Adapted pick. Commit [`c2907baf3f29`](https://github.com/etclabscore/core-geth/commit/c2907baf3f29b00b1ea4545e3d2c30531a966939), from [`c49aadc4b`](https://github.com/ethereum/go-ethereum/commit/c49aadc4b628c55da9948b0a1f37f487129ce28a) ([#31336](https://github.com/ethereum/go-ethereum/pull/31336)).
 
 **What upstream does**
 
@@ -3564,7 +3564,7 @@ Interdiff: 2 lines only in core-geth, 2 only in upstream.
 <a id="c31"></a>
 ### 31. internal/ethapi: include AuthorizationList in gas estimation (#33849)
 
-Equivalent pick. Commit [`1b39e784d49d`](https://github.com/etclabscore/core-geth/commit/1b39e784d49d45c48e6d6e7c9c4fab472195c091), from [`1625064c6`](https://github.com/ethereum/go-ethereum/commit/1625064c689ecb05f84a780d81b29e34c7b3fc7c) ([#33849](https://github.com/ethereum/go-ethereum/pull/33849)).
+Equivalent pick. Commit [`f9b0243c23e7`](https://github.com/etclabscore/core-geth/commit/f9b0243c23e70771d111fe7cf7ed2fde10382360), from [`1625064c6`](https://github.com/ethereum/go-ethereum/commit/1625064c689ecb05f84a780d81b29e34c7b3fc7c) ([#33849](https://github.com/ethereum/go-ethereum/pull/33849)).
 
 <details><summary>Full commit message</summary>
 
@@ -3602,7 +3602,7 @@ index a67ccc701..9a376e29a 100644
 <a id="c35"></a>
 ### 35. internal/ethapi: reject blob and setcode call args without "to" (#35695)
 
-Adapted pick. Commit [`a357cdd72a0b`](https://github.com/etclabscore/core-geth/commit/a357cdd72a0b4b67c5a26418291c5454acc25a2f), from [`a37c97d9d`](https://github.com/ethereum/go-ethereum/commit/a37c97d9d9da65d9330077bdb4db5a05d61b5240) ([#35695](https://github.com/ethereum/go-ethereum/pull/35695)).
+Adapted pick. Commit [`b30788edc29e`](https://github.com/etclabscore/core-geth/commit/b30788edc29e68d133400ad6daf9aa117b377d3d), from [`a37c97d9d`](https://github.com/ethereum/go-ethereum/commit/a37c97d9d9da65d9330077bdb4db5a05d61b5240) ([#35695](https://github.com/ethereum/go-ethereum/pull/35695)).
 
 **What upstream does**
 
@@ -3676,7 +3676,7 @@ Interdiff: 2 lines only in core-geth, 2 only in upstream.
 <a id="c36"></a>
 ### 36. accounts/external, signer/core: preserve set-code auth list (#35307)
 
-Adapted pick. Commit [`fe915b3b54e4`](https://github.com/etclabscore/core-geth/commit/fe915b3b54e485b191e94e47b6313e42440e7377), from [`d5e5111d3`](https://github.com/ethereum/go-ethereum/commit/d5e5111d3eeba19cb9b3998bf01199f3b19b58db) ([#35307](https://github.com/ethereum/go-ethereum/pull/35307)).
+Adapted pick. Commit [`2b740073402f`](https://github.com/etclabscore/core-geth/commit/2b740073402f2a5001f3efe7694ba2e00450fc8c), from [`d5e5111d3`](https://github.com/ethereum/go-ethereum/commit/d5e5111d3eeba19cb9b3998bf01199f3b19b58db) ([#35307](https://github.com/ethereum/go-ethereum/pull/35307)).
 
 **What upstream does**
 
@@ -3806,7 +3806,7 @@ Interdiff: 14 lines only in core-geth, 5 only in upstream.
 <a id="c39"></a>
 ### 39. core/types: validate yParity when decoding authorizations from JSON (#35761)
 
-Equivalent pick. Commit [`44ed0e6a68a9`](https://github.com/etclabscore/core-geth/commit/44ed0e6a68a9757fb8c1990968280573521abf0c), from [`5cac7ff29`](https://github.com/ethereum/go-ethereum/commit/5cac7ff2903fbf4f7aae188caf167a90efb128a9) ([#35761](https://github.com/ethereum/go-ethereum/pull/35761)).
+Equivalent pick. Commit [`927c98d003e8`](https://github.com/etclabscore/core-geth/commit/927c98d003e8aa5276cf0ec7a80d599da77dccba), from [`5cac7ff29`](https://github.com/ethereum/go-ethereum/commit/5cac7ff2903fbf4f7aae188caf167a90efb128a9) ([#35761](https://github.com/ethereum/go-ethereum/pull/35761)).
 
 <details><summary>Full commit message</summary>
 
@@ -3902,7 +3902,7 @@ index 18eeb1515..496f4c0ac 100644
 <a id="c40"></a>
 ### 40. core/types, internal/ethapi: allow non-canonical authorization yParity when decoding (#36024)
 
-Equivalent pick. Commit [`ea368a2126b6`](https://github.com/etclabscore/core-geth/commit/ea368a2126b632bc7806e2274b5059da86a78a7f), from [`3dee18e71`](https://github.com/ethereum/go-ethereum/commit/3dee18e7108cf3121a977adb2e2b13a8b59c19be) ([#36024](https://github.com/ethereum/go-ethereum/pull/36024)).
+Equivalent pick. Commit [`8072cb5c3846`](https://github.com/etclabscore/core-geth/commit/8072cb5c38465255c2c7063cd7172518f84850ed), from [`3dee18e71`](https://github.com/ethereum/go-ethereum/commit/3dee18e7108cf3121a977adb2e2b13a8b59c19be) ([#36024](https://github.com/ethereum/go-ethereum/pull/36024)).
 
 **Adaptation**
 
@@ -4017,7 +4017,7 @@ index 6503db30c..df9d14885 100644
 <a id="c41"></a>
 ### 41. crypto: reject recovery ids above 3 in nocgo ecrecover (#36132)
 
-Equivalent pick. Commit [`4ee3973d9a60`](https://github.com/etclabscore/core-geth/commit/4ee3973d9a60a192040b8d137dd1450324cd0b09), from [`8059ff8be`](https://github.com/ethereum/go-ethereum/commit/8059ff8beb3170eb8b977169ac51bb0423c97ee1) ([#36132](https://github.com/ethereum/go-ethereum/pull/36132)).
+Equivalent pick. Commit [`0a9ebc6548d5`](https://github.com/etclabscore/core-geth/commit/0a9ebc6548d5d1a744ff78bbd4cb6eb4c22417af), from [`8059ff8be`](https://github.com/ethereum/go-ethereum/commit/8059ff8beb3170eb8b977169ac51bb0423c97ee1) ([#36132](https://github.com/ethereum/go-ethereum/pull/36132)).
 
 **Adaptation**
 
@@ -4097,7 +4097,7 @@ index ea827530c..5bbc5742b 100644
 <a id="c42"></a>
 ### 42. ethclient: allow passing AuthorizationList to calls (#31198)
 
-Equivalent pick. Commit [`414c752f3185`](https://github.com/etclabscore/core-geth/commit/414c752f3185a05b3e8636b45b459f2e2532aee7), from [`846c14e21`](https://github.com/ethereum/go-ethereum/commit/846c14e21f5f7ceffe47898a34a520895b1b0f11) ([#31198](https://github.com/ethereum/go-ethereum/pull/31198)).
+Equivalent pick. Commit [`dfe75a57892c`](https://github.com/etclabscore/core-geth/commit/dfe75a57892cc774f73464c06c8932e3e0a07913), from [`846c14e21`](https://github.com/ethereum/go-ethereum/commit/846c14e21f5f7ceffe47898a34a520895b1b0f11) ([#31198](https://github.com/ethereum/go-ethereum/pull/31198)).
 
 **Adaptation**
 
@@ -4180,7 +4180,7 @@ index 53e2e3ae1..54a215d6e 100644
 <a id="c43"></a>
 ### 43. cmd/evm: run the set code checks in t9n (#36192)
 
-Adapted pick (partial). Commit [`a33025a339a8`](https://github.com/etclabscore/core-geth/commit/a33025a339a8feeb1e50b5d728c32e9483bd9fc3), from [`afc39ecb8`](https://github.com/ethereum/go-ethereum/commit/afc39ecb8a5cf1506b4bd05f31c14858d976883a) ([#36192](https://github.com/ethereum/go-ethereum/pull/36192)).
+Adapted pick (partial). Commit [`7ad9e2997adc`](https://github.com/etclabscore/core-geth/commit/7ad9e2997adcf25fcbb7793accad1af2592b6340), from [`afc39ecb8`](https://github.com/ethereum/go-ethereum/commit/afc39ecb8a5cf1506b4bd05f31c14858d976883a) ([#36192](https://github.com/ethereum/go-ethereum/pull/36192)).
 
 **What upstream does**
 
@@ -4259,7 +4259,7 @@ Interdiff: 6 lines only in core-geth, 12 only in upstream.
 <a id="c44"></a>
 ### 44. core/txpool/legacypool: don't treat accounts missing from the state as delegated
 
-Own code. Commit [`40620de89ae0`](https://github.com/etclabscore/core-geth/commit/40620de89ae0e6523c8f4766a8bddaea3e341ade).
+Own code. Commit [`3fb2a93faec6`](https://github.com/etclabscore/core-geth/commit/3fb2a93faec614b4ed4bd34491875c3ba7f5333d).
 
 **Rationale**
 
@@ -4291,7 +4291,7 @@ index c93af61dc..72162ef64 100644
 <a id="c45"></a>
 ### 45. internal/ethapi: validate set code args where core-geth builds them early
 
-Own code. Commit [`91e199686675`](https://github.com/etclabscore/core-geth/commit/91e1996866754fd991f857b886d6764c7bb85567).
+Own code. Commit [`1a29c2ea6cd6`](https://github.com/etclabscore/core-geth/commit/1a29c2ea6cd667c8d3315dad0a8fcf16c1610f12).
 
 **Rationale**
 
@@ -4339,7 +4339,7 @@ index df9d14885..44faa1ff6 100644
 <a id="c46"></a>
 ### 46. internal/ethapi: accept zero fees when the base fee is zero
 
-Own code. Commit [`a54c71443590`](https://github.com/etclabscore/core-geth/commit/a54c71443590da1d96e7492c4ea8bcdf0ee301a7).
+Own code. Commit [`170a38e7f912`](https://github.com/etclabscore/core-geth/commit/170a38e7f912a49569602d233c941ba4cbc3c513).
 
 **Rationale**
 
@@ -4404,7 +4404,7 @@ index 44faa1ff6..5c89e8d70 100644
 <a id="c47"></a>
 ### 47. eth/tracers: prestate lookup EIP7702 delegation account (#32080)
 
-Adapted pick. Commit [`f5b8adc4f5fe`](https://github.com/etclabscore/core-geth/commit/f5b8adc4f5fec8de626171e011c1dcd0d542158d), from [`0b21c4a63`](https://github.com/ethereum/go-ethereum/commit/0b21c4a63300ec883fb1a56c39adca1291794253) ([#32080](https://github.com/ethereum/go-ethereum/pull/32080)).
+Adapted pick. Commit [`f8606ced9bb5`](https://github.com/etclabscore/core-geth/commit/f8606ced9bb53d9dae792d77c571a3320282afe5), from [`0b21c4a63`](https://github.com/ethereum/go-ethereum/commit/0b21c4a63300ec883fb1a56c39adca1291794253) ([#32080](https://github.com/ethereum/go-ethereum/pull/32080)).
 
 **What upstream does**
 
@@ -4531,7 +4531,7 @@ Interdiff: 14 lines only in core-geth, 41 only in upstream.
 <a id="c48"></a>
 ### 48. eth/tracers: fix prestateTracer for EIP-6780 SELFDESTRUCT (#33050)
 
-Adapted pick. Commit [`890832803946`](https://github.com/etclabscore/core-geth/commit/8908328039467c7c1ff28d25bc2c699f85ce9823), from [`e6d34c1fe`](https://github.com/ethereum/go-ethereum/commit/e6d34c1fee407e77b1ea573346336a4b57c94a8b) ([#33050](https://github.com/ethereum/go-ethereum/pull/33050)).
+Adapted pick. Commit [`5e4465649c31`](https://github.com/etclabscore/core-geth/commit/5e4465649c3156661ab2adb3f5a791c29539905a), from [`e6d34c1fe`](https://github.com/ethereum/go-ethereum/commit/e6d34c1fee407e77b1ea573346336a4b57c94a8b) ([#33050](https://github.com/ethereum/go-ethereum/pull/33050)).
 
 **What upstream does**
 
@@ -4585,7 +4585,7 @@ Interdiff: 2 lines only in core-geth, 1 only in upstream.
 <a id="c50"></a>
 ### 50. eth/tracers/native: apply EIP-6780 to SELFDESTRUCT in the state diff tracer
 
-Own code. Commit [`e12ee5f41355`](https://github.com/etclabscore/core-geth/commit/e12ee5f4135583475b9722e4206644c78a3aed81).
+Own code. Commit [`bb141caa5407`](https://github.com/etclabscore/core-geth/commit/bb141caa54070d181f097e66064636c91e3992f0).
 
 **Rationale**
 
@@ -4655,7 +4655,7 @@ index 39f4bacc6..2a787e455 100644
 <a id="c54"></a>
 ### 54. params: list the Wasp transitions for Classic and Mordor
 
-Own code. Commit [`455dac604c4f`](https://github.com/etclabscore/core-geth/commit/455dac604c4f62dee18ee3e4f16d1dd7c0da2de5).
+Own code. Commit [`36975502d144`](https://github.com/etclabscore/core-geth/commit/36975502d144667c1ff3b0e03544c41132a50d6b).
 
 **Rationale**
 
@@ -4726,7 +4726,7 @@ index fee10d750..57b8c4007 100644
 <a id="c55"></a>
 ### 55. params: read waspBlock in the Ethereum Classic genesis format
 
-Own code. Commit [`756b0944ff9a`](https://github.com/etclabscore/core-geth/commit/756b0944ff9a3091221e167417fa82828b3e8fac).
+Own code. Commit [`423e83b8e67f`](https://github.com/etclabscore/core-geth/commit/423e83b8e67fbd49c7c6ee1e49c884e26cd8f97b).
 
 **Rationale**
 
@@ -4770,7 +4770,7 @@ index 57b8c4007..fd9f4e354 100644
 <a id="c56"></a>
 ### 56. build: run the Wasp ECES fixtures
 
-Own code. Commit [`42b6dae31b63`](https://github.com/etclabscore/core-geth/commit/42b6dae31b63665d881997969c6885018ad4853d).
+Own code. Commit [`b3172fd033cf`](https://github.com/etclabscore/core-geth/commit/b3172fd033cf99f0cf9797e190110ff0de766d80).
 
 **Rationale**
 
@@ -4799,14 +4799,14 @@ index 4a66e8820..956b8858e 100644
 
 ## Own tests
 
-- [`ffd1072ce`](https://github.com/etclabscore/core-geth/commit/ffd1072cee482a107c2441df7d2276549d30bd03) miner: test the gas limit at the EIP-1559 fork block: `miner/worker_cg_test.go`
-- [`05686bfd9`](https://github.com/etclabscore/core-geth/commit/05686bfd97f95300332a8bcc0f75900a18fc8805) all: add ETC Wasp tests for EIP-7702: `core/etc_wasp_test.go`, `core/state/statedb_test.go`, `core/vm/runtime/runtime_test.go`, `params/confp/internal/convert_test.go`, `tests/config_cg_test.go`, `tests/init_etc.go`
-- [`de1f63666`](https://github.com/etclabscore/core-geth/commit/de1f63666a127728e73bb0e2a64237b146fbfed9) core: add ETC Wasp tests for EIP-7702 authorizations: `core/etc_wasp_test.go`
-- [`e1824d052`](https://github.com/etclabscore/core-geth/commit/e1824d05245613496e02522f2590cc5c1b27c3c5) core: add ETC Wasp test for EXTCODE* on delegated accounts: `core/etc_wasp_test.go`
-- [`51beffad0`](https://github.com/etclabscore/core-geth/commit/51beffad01d4b4ec84a2455f9d508af4b4649e4f) core, core/types: add ETC Wasp tests for signer tx types: `core/etc_wasp_test.go`, `core/types/transaction_signing_test.go`
-- [`21886cf04`](https://github.com/etclabscore/core-geth/commit/21886cf0460a51e9fbf35cfb2631d0f3f92096b2) core/txpool/legacypool: add ETC Wasp tests: `core/txpool/legacypool/legacypool_etc_test.go`
-- [`b9c3257b0`](https://github.com/etclabscore/core-geth/commit/b9c3257b008c9bb0ca8b095772366a579248b24a) internal/ethapi: add ETC Wasp tests for calls with an authorization list: `internal/ethapi/api_cg_test.go`
-- [`c300a5926`](https://github.com/etclabscore/core-geth/commit/c300a5926f5dca6430973ae868098f8b5f9d1ff8) eth/tracers: add ETC Wasp tests for the prestate tracer: `eth/tracers/internal/tracetest/testdata/prestate_tracer/7702_delegate_block.json`, `eth/tracers/internal/tracetest/testdata/prestate_tracer_with_diff_mode/suicide_etc_wasp.json`
-- [`36b998058`](https://github.com/etclabscore/core-geth/commit/36b998058ef19602c24eda91c9093e40054b6d98) tests, core: enable EIP-1153 and EIP-5656 in the ETC Wasp test configs: `core/etc_wasp_test.go`, `tests/init_etc.go`
-- [`339b9020b`](https://github.com/etclabscore/core-geth/commit/339b9020b79a2bee1fd59cfb54c7652865620b81) core: test EIP-1153 with EIP-7702 delegation on ETC Wasp: `core/etc_wasp_test.go`
-- [`a93ddde4a`](https://github.com/etclabscore/core-geth/commit/a93ddde4a372611b49267d5aefef15031b264d7c) tests: replay Cancun EIP-1153 and EIP-5656 state tests on ETC Wasp: `tests/state_etc_wasp_test.go`
+- [`5dbd572ec`](https://github.com/etclabscore/core-geth/commit/5dbd572ec1cb2140afaa274d2e2cc8fb72ee8b0e) miner: test the gas limit at the EIP-1559 fork block: `miner/worker_cg_test.go`
+- [`6b20d8e41`](https://github.com/etclabscore/core-geth/commit/6b20d8e41188b15e69c1f798d5745e68c564b744) all: add ETC Wasp tests for EIP-7702: `core/etc_wasp_test.go`, `core/state/statedb_test.go`, `core/vm/runtime/runtime_test.go`, `params/confp/internal/convert_test.go`, `tests/config_cg_test.go`, `tests/init_etc.go`
+- [`b7c539e55`](https://github.com/etclabscore/core-geth/commit/b7c539e55d28b84ad065fff333f66c29a83a5cc6) core: add ETC Wasp tests for EIP-7702 authorizations: `core/etc_wasp_test.go`
+- [`c309ced31`](https://github.com/etclabscore/core-geth/commit/c309ced3112ddae0df886cfa212a22c352974b8b) core: add ETC Wasp test for EXTCODE* on delegated accounts: `core/etc_wasp_test.go`
+- [`af4fb1fce`](https://github.com/etclabscore/core-geth/commit/af4fb1fcea2f1937bd0166a0459ff2e3374af0e5) core, core/types: add ETC Wasp tests for signer tx types: `core/etc_wasp_test.go`, `core/types/transaction_signing_test.go`
+- [`acd2cd888`](https://github.com/etclabscore/core-geth/commit/acd2cd8884a2b3092a7d196b9b1dd779d38b7789) core/txpool/legacypool: add ETC Wasp tests: `core/txpool/legacypool/legacypool_etc_test.go`
+- [`12001c44a`](https://github.com/etclabscore/core-geth/commit/12001c44a059d4fb906a364a89fbce3795470e75) internal/ethapi: add ETC Wasp tests for calls with an authorization list: `internal/ethapi/api_cg_test.go`
+- [`139246553`](https://github.com/etclabscore/core-geth/commit/139246553e8268103fa00622a12aa0daf6d8901f) eth/tracers: add ETC Wasp tests for the prestate tracer: `eth/tracers/internal/tracetest/testdata/prestate_tracer/7702_delegate_block.json`, `eth/tracers/internal/tracetest/testdata/prestate_tracer_with_diff_mode/suicide_etc_wasp.json`
+- [`522d12f3a`](https://github.com/etclabscore/core-geth/commit/522d12f3ac336f352f64129e76b6e0ab2a23dc16) tests, core: enable EIP-1153 and EIP-5656 in the ETC Wasp test configs: `core/etc_wasp_test.go`, `tests/init_etc.go`
+- [`b52765eef`](https://github.com/etclabscore/core-geth/commit/b52765eef42ae898f7f6ef046d75e9922d36acd1) core: test EIP-1153 with EIP-7702 delegation on ETC Wasp: `core/etc_wasp_test.go`
+- [`ab29add5b`](https://github.com/etclabscore/core-geth/commit/ab29add5b1c9d3ec6e5d7344da70e4da5014ff68) tests: replay Cancun EIP-1153 and EIP-5656 state tests on ETC Wasp: `tests/state_etc_wasp_test.go`
